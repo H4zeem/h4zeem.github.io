@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FORGE: food, training and health in one journal</title>
+<meta name="description" content="Track food, training, water, steps, sleep and weight in one fast, private journal. Free on Android and Windows.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="FORGE">
+<meta property="og:description" content="Food, training and health in one fast, private journal.">
+<meta property="og:image" content="https://h4zeem.github.io/icon.png">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+:root{color-scheme:dark;--ink:#fff9f2;--soft:#b9b8bf;--card:#151518;--line:#353539;--accent:#ff803f;--fill:#b83c08}
+*{box-sizing:border-box;margin:0}
+body{background:#000;color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:14px}
+.skip{position:absolute;left:16px;top:-99px;padding:12px 18px;background:var(--fill);border-radius:14px;z-index:1}
+.skip:focus{top:12px}
+header,main,footer{max-width:1080px;margin:auto;padding-inline:24px}
+header,footer nav{display:flex;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between;padding-block:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em;text-decoration:none;min-height:44px}
+.brand img{border-radius:9px}
+header>a:last-child,footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--soft);text-decoration:none}
+header>a:last-child:hover,footer a:hover{color:var(--ink)}
+.hero{text-align:center;padding-block:56px 0}
+h1{font-size:clamp(42px,8.5vw,84px);line-height:1;letter-spacing:-.045em;font-weight:800;text-wrap:balance}
+h1 b{font-weight:inherit;white-space:nowrap}
+h1 b:last-child{color:var(--accent)}
+.hero>p{max-width:34ch;margin:22px auto 30px;color:var(--soft);font-size:clamp(18px,2.2vw,21px);text-wrap:balance}
+.get{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.get a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:16px;background:var(--fill);color:#fff;font-weight:650;text-decoration:none;transition:filter .15s}
+.get a+a{background:#232328}
+.get a:hover{filter:brightness(1.18)}
+.shots{display:flex;justify-content:center;gap:clamp(12px,3vw,32px);margin-top:64px;height:clamp(300px,52vw,560px);overflow:hidden;-webkit-mask:linear-gradient(#000 72%,transparent);mask:linear-gradient(#000 72%,transparent)}
+.shots img{width:min(30%,290px);height:auto;align-self:flex-start;border:1px solid var(--line);border-radius:clamp(16px,3vw,34px)}
+.shots img:not(:nth-child(2)){margin-top:clamp(28px,6vw,72px);opacity:.75}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;padding:48px 0 0;list-style:none}
+.facts li{background:var(--card);border-radius:20px;padding:22px;color:var(--soft)}
+.facts h2{font-size:18px;color:var(--ink);letter-spacing:-.01em;margin-bottom:4px}
+footer{padding-block:40px;color:var(--soft);font-size:15px}
+footer nav{gap:4px 24px}
+@media(max-width:640px){.hero{padding-top:32px}.shots{height:auto;margin-top:44px;-webkit-mask:none;mask:none}.shots img{width:min(78%,320px);opacity:1}.shots img:not(:nth-child(2)){display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36">FORGE</a>
+<a href="https://h4zeem.github.io/forge-legal/support.html">Support</a>
+</header>
+<main id="main">
+<section class="hero">
+<h1><b>Every rep.</b> <b>Every meal.</b> <b>One journal.</b></h1>
+<p>Food, training, water, steps, sleep and weight. Logged in seconds, kept on your device.</p>
+<div class="get">
+<a href="https://play.google.com/store/apps/details?id=com.hazem.forge">Get it on Google Play</a>
+<a href="https://apps.microsoft.com/detail/9MXSRNLJG0C5">Get it for Windows</a>
+</div>
+<div class="shots">
+<img src="food.webp" width="540" height="1200" alt="The Food screen with today’s calories and recent foods." loading="lazy">
+<img src="today.webp" width="540" height="1200" alt="The Today screen with a 46-day streak, calories left, sleep, weight, water and steps." fetchpriority="high">
+<img src="progress.webp" width="540" height="1200" alt="The Progress screen with a momentum score and weekly trends." loading="lazy">
+</div>
+</section>
+<ul class="facts">
+<li><h2>Free to track</h2>Logging, barcodes, history, progress and backups cost nothing.</li>
+<li><h2>Private by default</h2>No account. Your journal stays on your device.</li>
+<li><h2>Works offline</h2>Log sets, meals and water without a signal.</li>
+<li><h2>Go further with Pro</h2>More food AI, meal plans and training plans, with no ads.</li>
+</ul>
+</main>
+<footer>
+<nav aria-label="More">
+<a href="https://h4zeem.github.io/forge-legal/support.html">Support</a>
+<a href="https://h4zeem.github.io/forge-legal/privacy.html">Privacy</a>
+<a href="https://h4zeem.github.io/forge-legal/terms.html">Terms</a>
+<a href="mailto:ForgeSupp@proton.me">ForgeSupp@proton.me</a>
+</nav>
+</footer>
+</body>
+</html>
